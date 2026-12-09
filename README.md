@@ -35,8 +35,8 @@ The eight core sites contain **27,695 native radar cells**, **11.46 million cell
 
 | Platform | Download URL | Extraction code |
 | --- | --- | --- |
-| Google Drive | `GOOGLE_DRIVE_URL` | - |
-| Baidu Netdisk | Download[' https://pan.baidu.com/s/1JJYJSQtOcsdyCou1bqJxSA?pwd=bp6q'] | ` bp6q` |
+| Google Drive | [Download](https://drive.google.com/file/d/1pf7zc_RCSuUB0BCBRqbdQDB_CHxqdvX5/view?usp=drive_link) | - |
+| Baidu Netdisk |[Download](https://pan.baidu.com/s/1JJYJSQtOcsdyCou1bqJxSA?pwd=bp6q) | `bp6q` |
 
 ## Environment and installation
 
