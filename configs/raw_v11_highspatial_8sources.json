@@ -1,0 +1,85 @@
+{
+  "dataset_version": "V11",
+  "dataset_protocol": "raw_v11_highspatial_8sources_forecast",
+  "input_revision_note": "Rebuilt from the updated eight-source Excel workbooks under data/raw_8 while preserving the V10 construction protocol.",
+  "expected_source_count": 8,
+  "history_minutes": 360.0,
+  "horizons_minutes": [20.0, 60.0, 120.0],
+  "field_skeleton_points": 1024,
+  "hard_pool_fraction": 0.2,
+  "sources": [
+    {
+      "source_id": "DWQ",
+      "folder": "DWQ",
+      "hotspot_pool_size": 2048,
+      "source_status": "updated_raw_acquisition",
+      "event_label_status": "provided_source_file_external_provenance_not_documented"
+    },
+    {
+      "source_id": "HS",
+      "folder": "HS",
+      "hotspot_pool_size": 1024,
+      "source_status": "updated_raw_acquisition",
+      "event_label_status": "provided_source_file_external_provenance_not_documented"
+    },
+    {
+      "source_id": "HY",
+      "folder": "HY",
+      "hotspot_pool_size": 2048,
+      "source_status": "updated_raw_acquisition",
+      "event_label_status": "same_measurement_candidate_not_independent_ground_truth",
+      "event_label_note": "The event timestamp was derived from the same measurement record and is not an independent field-verified ground-truth label."
+    },
+    {
+      "source_id": "JB",
+      "folder": "JB",
+      "hotspot_pool_size": 1024,
+      "source_status": "updated_raw_acquisition",
+      "event_label_status": "provided_source_file_external_provenance_not_documented"
+    },
+    {
+      "source_id": "LHL",
+      "folder": "LHL",
+      "hotspot_pool_size": 877,
+      "source_status": "updated_raw_acquisition",
+      "event_label_status": "provided_source_file_external_provenance_not_documented"
+    },
+    {
+      "source_id": "QK",
+      "folder": "QK",
+      "hotspot_pool_size": 928,
+      "source_status": "updated_raw_acquisition",
+      "event_label_status": "provided_source_file_external_provenance_not_documented"
+    },
+    {
+      "source_id": "YC",
+      "folder": "YC",
+      "hotspot_pool_size": 1029,
+      "source_status": "updated_raw_acquisition",
+      "event_label_status": "provided_source_file_external_provenance_not_documented"
+    },
+    {
+      "source_id": "ZD",
+      "folder": "ZD",
+      "hotspot_pool_size": 4096,
+      "source_status": "updated_raw_acquisition",
+      "event_label_status": "same_measurement_candidate_not_independent_ground_truth",
+      "event_label_note": "The event timestamp was derived from the same measurement record and is not an independent field-verified ground-truth label."
+    }
+  ],
+  "coordinate_policy": {
+    "physical_coordinates_available": false,
+    "excel_column_index_is_physical_coordinate": false,
+    "default_spatial_context_radius": 0
+  },
+  "protocols": {
+    "spatial_dense": {
+      "dataset_split_key": "joint_all_sources",
+      "claim": "unseen deformation-monitoring-cell generalization with shared calendar coverage"
+    },
+    "joint_all_sources_walk_forward": {
+      "dataset_split_key": "joint_all_sources_walk_forward",
+      "claim": "strict future-time generalization with targets retained inside each chronological split"
+    }
+  }
+}
