@@ -25,7 +25,7 @@ usage() {
     '  train               Retrain the four paper networks on eight development sites' \
     '  replay-development  Recompute Tables 6, 8 and 9 with the released checkpoints' \
     '  evaluate-unseen      Recompute Table 7 on eligible YA and MRK windows' \
-    '  audit-horizons       Audit observation matching at 20, 60 and 120 minutes' \
+    '  horizon-matching    Recompute Table 4 temporal matching statistics' \
     '  sampling             Retrain both sampling variants for Table 10' \
     '  replay-sampling      Rebuild Table 10 exactly from the archived sampling results' \
     '' \

@@ -13,30 +13,42 @@ The eight core sites contain **27,695 native radar cells**, **11.46 million cell
 
 ### Dataset structure
 
+![GBD-L8 radar products, temporal observations, and benchmark targets](display/dataset-overview.png)
+
+**Figure 1.** GBD-L8 organizes radar images and maps, aligned time series, and prediction targets. Event reference times anchor the monitoring intervals used to construct the benchmark.
+
 ### Radar observations across sites
 
 ![Radar images at T1–T4 for DWQ, HS, LHL, HY, QK, JB, ZD, YC, YA, and MRK](display/radar-observations.png)
 
-**Figure 1.** Each column shows one site at four representative acquisition epochs. Red boxes mark the monitored deformation regions.
+**Figure 2.** Each column shows one site at four representative acquisition epochs. Red boxes mark the monitored deformation regions.
 
 ### Monitoring environments
 
 ![Monitoring scenes across the ten sites, with radar imaging geometry and deployment examples](display/monitoring-environments.png)
 
-**Figure 2.** The scenes cover natural and human-modified slopes. The lower panels illustrate range–azimuth geometry and how radar placement affects viewing coverage.
+**Figure 3.** The scenes cover natural and human-modified slopes. The lower panels illustrate range–azimuth geometry and how radar placement affects viewing coverage.
 
 ### From radar products to time series
 
 ![Deformation maps, coherence maps, cumulative deformation, monitored regions, and three aligned time series](display/radar-products-and-time-series.png)
 
-**Figure 3.** The site panels show radar images, deformation maps, coherence maps, cumulative deformation, and the monitored regions. Within each site, the three forecast variables are aligned to the native acquisitions.
+**Figure 4.** The site panels show radar images, deformation maps, coherence maps, cumulative deformation, and the monitored regions. Within each site, the three forecast variables are aligned to the native acquisitions.
 
 ### Download
+
+The release includes code, processed data, and model weights in `./GBD-L8/`.
 
 | Platform | Download URL | Extraction code |
 | --- | --- | --- |
 | Google Drive | [Download](https://drive.google.com/file/d/1pf7zc_RCSuUB0BCBRqbdQDB_CHxqdvX5/view?usp=drive_link) | - |
-| Baidu Netdisk |[Download](https://pan.baidu.com/s/1JJYJSQtOcsdyCou1bqJxSA?pwd=bp6q) | `bp6q` |
+| Baidu Netdisk | [Download](https://pan.baidu.com/s/1JJYJSQtOcsdyCou1bqJxSA?pwd=bp6q) | `bp6q` |
+
+Place the downloaded `data/` directory under `./GBD-L8/` and run the commands from that directory.
+
+```bash
+sha256sum -c SHA256SUMS
+```
 
 ## Environment and installation
 
@@ -89,14 +101,14 @@ bash train_test.sh evaluate-unseen \
   --output outputs/unseen
 ```
 
-The command uses the released checkpoints and calibration for Table 7. [Table 7 results](reference/unseen/sitewise.csv)
+Table 7 uses the released checkpoints and a fixed prediction correction fitted on the eight core-site validation partitions. YA and MRK are held out from fitting and evaluated zero-shot. [Table 7 results](reference/unseen/sitewise.csv)
 
 ### Temporal matching and sampling
 
 Recompute the temporal matching statistics in Table 4 and the sampling comparison in Table 10.
 
 ```bash
-bash train_test.sh audit-horizons --output outputs/horizon_audit
+bash train_test.sh horizon-matching --output outputs/horizon_matching
 bash train_test.sh replay-sampling --output outputs/sampling_replay
 ```
 
