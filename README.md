@@ -11,29 +11,23 @@ A GB-DInSAR dataset and benchmark for forecasting LOS displacement, velocity, an
 
 The eight core sites contain **27,695 native radar cells**, **11.46 million cell-time observations**, and **1.50 million candidate forecasting windows**. The benchmark uses a **360-minute** observation history and forecasts at **20, 60, and 120 minutes** on the original acquisition timelines.
 
-### Dataset structure
-
-![GBD-L8 radar products, temporal observations, and benchmark targets](display/dataset-overview.png)
-
-**Figure 1.** GBD-L8 organizes radar images and maps, aligned time series, and prediction targets. Event reference times anchor the monitoring intervals used to construct the benchmark.
-
 ### Radar observations across sites
 
 ![Radar images at T1–T4 for DWQ, HS, LHL, HY, QK, JB, ZD, YC, YA, and MRK](display/radar-observations.png)
 
-**Figure 2.** Each column shows one site at four representative acquisition epochs. Red boxes mark the monitored deformation regions.
+**Figure 1.** Each column shows one site at four representative acquisition epochs. Red boxes mark the monitored deformation regions.
 
 ### Monitoring environments
 
 ![Monitoring scenes across the ten sites, with radar imaging geometry and deployment examples](display/monitoring-environments.png)
 
-**Figure 3.** The scenes cover natural and human-modified slopes. The lower panels illustrate range–azimuth geometry and how radar placement affects viewing coverage.
+**Figure 2.** The scenes cover natural and human-modified slopes. The lower panels illustrate range–azimuth geometry and how radar placement affects viewing coverage.
 
 ### From radar products to time series
 
 ![Deformation maps, coherence maps, cumulative deformation, monitored regions, and three aligned time series](display/radar-products-and-time-series.png)
 
-**Figure 4.** The site panels show radar images, deformation maps, coherence maps, cumulative deformation, and the monitored regions. Within each site, the three forecast variables are aligned to the native acquisitions.
+**Figure 3.** The site panels show radar images, deformation maps, coherence maps, cumulative deformation, and the monitored regions. Within each site, the three forecast variables are aligned to the native acquisitions.
 
 ### Download
 
